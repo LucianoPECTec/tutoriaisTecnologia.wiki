@@ -180,9 +180,24 @@ BRASIL. Ministério da Educação. Base Nacional Comum Curricular. Educação é
 base. Brasília: MEC/Consed/Undime, 2018.
 BRASIL. Ministério da Educação. Computação – Complemento à BNCC. Brasília, DF: 
 MEC, 2022.
+
 CHELLA, M. T. Ambiente de robótica para aplicações educacionais com SuperLogo.
 2002. Dissertação (Mestrado) – Faculdade de Engenharia Elétrica e de Computação, 
-Universidade Estadual de Campinas, Campinas, 2002. Disponível em: [https://repositorio. unicamp.br/Busca/Download?codigoArquivo=468832](https://repositorio. unicamp.br/Busca/Download?codigoArquivo=468832). Acesso em: 7 jul. 2023
+Universidade Estadual de Campinas, Campinas, 2002. Disponível em: [Repositório UNICAMP](https://repositorio. unicamp.br/Busca/Download?codigoArquivo=468832)
+
+MIRANDA, L. C. RoboFácil: especificação e implementação de artefatos de 
+hardware e software de baixo custo para um kit de robótica educacional. 2006. 
+Dissertação (Mestrado em Informática) – Núcleo de Computação Eletrônica, Universidade Federal do Rio de Janeiro, Rio de Janeiro, 2006.
+
+RUSSELL, M. K.; AIRASIAN, P. W. Avaliação em sala de aula: conceitos e aplicações. 7. ed. Porto Alegre: AMGH, 2014.
+SÃO PAULO (ESTADO). Secretaria da Educação. Diretrizes Curriculares Tecnologia 
+e Inovação. São Paulo: SEDUC, 2019. Disponível em: [EFAPE](https://efape.educacao.sp.gov. br/curriculopaulista/wp-content/uploads/2020/02/diretrizes-curriculares-tecnologia-einovacao.pdf). Acesso em: 26 jun. 2023.
+
+SOUZA, F. A.; FALCÃO, T. P.; MELLO, R. F. O ensino de programação na Educação 
+Básica: uma revisão da literatura. In: XXXII Simpósio Brasileiro de Informática na 
+Educação (SBIE), 2021, Porto Alegre. Anais… Porto Alegre: SBIE, 2021. p. 1265-1275. 
+WING, J. Computational thinking. Communications of the ACM, v. 49, n. 3, p. 33-35, 
+2006
 
 
 
