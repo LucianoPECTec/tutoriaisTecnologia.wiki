@@ -1,0 +1,1 @@
+Bem vindos a nossa Wiki de Tecnologia para professores, CGPs e CGPGs da Diretoria de Ensino Sul 1, aqui é a sua enciclopédia das aulas e projetos da disciplina de tecnologia e inovação da [DE Sul1 ](https://desul1.educacao.sp.gov.br/)
