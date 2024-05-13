@@ -35,7 +35,32 @@ function draw() {
 }
 <br>
 
+# Guia de Cores RGB:
+Vermelho:<br>
+Código:` fill(255, 0, 0);`
+Descrição: Cor vermelha, sem verde nem azul.<br>
 
+Verde:
+Código:` fill(0, 255, 0);`
+Descrição: Cor verde, sem vermelho nem azul.<br>
+Azul:
+Código:` fill(0, 0, 255);`
+Descrição: Cor azul, sem vermelho nem verde.<br>
+Amarelo:
+Código: `fill(255, 255, 0);`
+Descrição: Cor amarela, vermelho máximo e verde máximo, sem azul.<br>
+Magenta:
+Código: `fill(255, 0, 255);`
+Descrição: Cor magenta, vermelho máximo e azul máximo, sem verde.<br>
+Ciano:<br>
+Código: `fill(0, 255, 255);`
+Descrição: Cor ciano, verde máximo e azul máximo, sem vermelho.
+Branco:<br>
+Código: `fill(255);`
+Descrição: Cor branca, com vermelho, verde e azul máximos.
+Preto:<br>
+Código:` fill(0);`
+Descrição: Cor preta, sem vermelho, verde ou azul.
 
 
 
